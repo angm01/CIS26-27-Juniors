@@ -1,0 +1,11 @@
+Box Model - describes the size of each element as a series of nested boxes.
+Content - The innermost box containst the content of the element, such as text or images. 
+Surrounding the content box is the padding box, which adds space between the content and the border. The CSS property used to style the padding is `padding`. 
+The border box surrounds the padding and defines the edge of the element. The CSS property used to style the border is `border`. 5px solid #000; is an example of a border style that creates a solid black border with a width of 5 pixels. 
+Finally, the margin box is the outermost layer that creates space between the element and other elements on the page. The CSS property used to style the margin is `margin`. Each of these boxes can be styled using CSS properties to control their size, color, and spacing. margin: 30px 4px 25px; 
+
+Order of Box Sides - Top, Right, Bottom, Left (TRBL) is the order in which the sides of the box are defined in CSS. This order is important when specifying values for properties like `margin`, `padding`, and `border`. For example, when using shorthand properties, the first value corresponds to the top side, the second to the right side, the third to the bottom side, and the fourth to the left side. If only one value is provided, it applies to all four sides. If two values are provided, the first applies to the top and bottom, while the second applies to the left and right.
+Padding: 5px 10px 15px 10px; - This shorthand property sets the padding for the top, right, bottom, and left sides of the element respectively. In this example, the top padding is 5px, the right padding is 10px, the bottom padding is 15px, and the left padding is 10px.
+Padding: 10px 15px; - This shorthand property sets the padding for the top and bottom to 10px, and the left and right to 15px.
+margin-top: 10px; - This property sets the top margin of the element to 10 pixels.
+padding-right: 20px; - This property sets the right padding of the element to 20 pixels.
