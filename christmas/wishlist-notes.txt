@@ -1,0 +1,76 @@
+CHRISTMAS 2026 WISHLIST — PLANNING TABLE 
+Angus McAllister | Prices in USD. 
+ 
+# | Item name | Price | Store link | Short description | Photo saved as 
+1 | iPhone Duo | From $1,999 | https://www.apple.com/shop/buy-iphone | I could unfold this phone when I want more room to watch a video. | item1.jpg 
+2 | Sceptre 24.5-inch Curved Gaming Monitor | $117.98 | https://www.sceptre.com/Monitors/Gaming-Series/C255B-FWT240-25-Curved-Gaming-240Hz-Monitor-product1461category12category100.html | A second screen would keep Discord visible while I play on my main monitor. | item2.jpg 
+3 | AMD Ryzen 7 9800X3D | $399.99 | https://www.microcenter.com/product/687907/amd-ryzen-7-9800x3d-granite-ridge-am5-470ghz-8-core-boxed-processor-heatsink-not-included | This is the processor I would build my next gaming upgrade around. | item3.jpg 
+4 | DataVac Electric Duster | $125.99 | https://metrovac.com/products/datavac-electric-duster | A reusable electric duster would help me clean the dusty corners of my setup. | item4.jpg 
+5 | Tissot PRX 40mm | $850.00 | https://www.tissotwatches.com/en-us/T1374071111100.html | I like how the white watch face looks against the silver bracelet. | item5.jpg 
+6 | One Year of ChatGPT Plus | $240 for 12 months | https://chatgpt.com/pricing/ | I would use Plus to work through Python errors and build my Discord bot. | item6.jpg 
+7 | One Year of Claude Pro | $200 per year | https://claude.com/pricing | Claude Pro would give me another way to explore coding ideas. | item7.jpg 
+8 | Tesla Roadster Reservation | $50,000 reservation deposit | https://www.tesla.com/roadster | My dream gift would be a reservation for a Tesla Roadster. | item8.jpg 
+9 | GeForce RTX 5090 | $7,899.99 | https://www.bestbuy.com/product/gigabyte-geforce-rtx-5090-windforce-oc-32g-gddr7-pci-express-5-0-graphics-card/JJGHT5QK8Y | This graphics card would be my dream upgrade for games with detailed lighting. | item9.jpg 
+ 
+DETAILS FOR THE ITEM PAGES 
+ 
+1. iPhone Duo 
+The screen size is what caught my attention. I could fold it shut to carry it around. When I want to watch something, I could open it up again. 
+- Folding design 
+- Outer screen 
+- Larger inner screen 
+ 
+2. Sceptre 24.5-inch Curved Gaming Monitor 
+I want to stop switching windows every time someone messages me. A second screen would give Discord a spot of its own. I could also keep instructions open while writing code. 
+- 24.5-inch curved display 
+- Full HD resolution 
+- Up to 240 Hz refresh rate 
+ 
+3. AMD Ryzen 7 9800X3D 
+My favorite part of a PC upgrade is figuring out which part will make a difference. This CPU interests me because its extra cache is designed with gaming in mind. I would check my motherboard and cooler before planning the swap. 
+- 8 cores 
+- 16 threads 
+- AM5 socket 
+ 
+4. DataVac Electric Duster 
+Dust collects around my keyboard and the vents on my PC. I like that this duster plugs in, so I could use it whenever my setup needs cleaning. The narrow attachment would help me reach small gaps. 
+- Corded electric power 
+- Reusable duster 
+- Interchangeable attachments 
+ 
+5. Tissot PRX 40mm 
+The textured white dial was the first thing I noticed about this watch. The links in the bracelet follow the shape of the case. I could wear it with a hoodie or save it for a nicer outfit. 
+- 40 mm case 
+- Powermatic 80 automatic movement 
+- Stainless steel bracelet 
+ 
+6. One Year of ChatGPT Plus 
+Sometimes I understand an error better when I can ask about one line at a time. I would use Plus to practice that with my Discord bot. My wishlist price covers twelve monthly payments of $20. 
+- Monthly billing 
+- File uploads 
+- Voice conversations 
+ 
+7. One Year of Claude Pro 
+I would like to see how two assistants explain the same piece of code. One explanation might click when the other leaves me stuck. The annual plan would cover a full year of projects. 
+- Annual billing option 
+- Projects 
+- Expanded usage compared with Free 
+ 
+8. Tesla Roadster Reservation 
+The Roadster is the biggest dream on my list. I like how low the car sits and how different it looks from a regular Tesla. The price on my card covers the reservation deposit, and the vehicle would cost extra. 
+- Electric sports car 
+- Removable glass roof 
+- Reservation toward a future order 
+ 
+9. GeForce RTX 5090 
+I would love to turn up the graphics settings in my favorite games. I am especially curious about how reflections look with ray tracing enabled. Before installing a card like this, I would check the space and power supply in my PC. 
+- 32 GB GDDR7 memory 
+- Blackwell architecture 
+- Ray tracing support 
+ 
+Price notes 
+ChatGPT Plus: https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus 
+Roadster reservation amount: https://electrek.co/2026/09/20/tesla-reopens-50000-roadster-reservations-october-1-unveil/ 
+Images: nine product pictures selected and supplied for this project. 
+Monitor price reference: Walmart listing for Sceptre C255B-FWT240. 
+RTX 5090 price is a marketplace seller listing for the Gigabyte Windforce OC model. 
