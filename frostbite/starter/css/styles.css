@@ -1,4 +1,39 @@
-
+table {
+  width: 100%;
+  
+}
+th, td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-cocoa);
+}
+th {
+   color: var(--color-cream);
+   background-color: var(--color-cocoa);
+}
+ 
+.callout
+   {
+   padding: 10px 15px;
+   border-left: 8px solid var(--color-gold);
+   background-color: white;
+   }
+ 
+   .coupon {
+      width: 60%;
+      margin: 25px auto;
+      padding: 20px;
+      border: 3px dashed var(--color-red);
+      text-align: center;
+      font-weight: bold;
+   }
+ 
+   .site-footer {
+      padding: 20px;
+      text-align: center;
+      color: var(--color-cream);
+      background-color: var(--color-cocoa);
+   }
 /* ----------------------------------------------------------
    STEP 6: PHASE 2 PREVIEW - BOX-SIZING
    (We will write this together.)
